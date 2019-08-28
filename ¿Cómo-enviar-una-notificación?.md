@@ -15,7 +15,9 @@ Primero algunas recomendaciones y/o observaciones:
    * NOTIFICACIÓN
       *  Titulo
       *  Cuerpo (Texto de la notificación, limitado a 160 caracteres)
-      *  Imagen (A mostrar anexada, el mismo sistema Android o iOS suelen recortarlas)
+      *  Imagen (A mostrar anexada, el mismo sistema Android o iOS suelen recortarlas) 
+
+         _**NOTA:** (Para usar una imagen de almacenada en drive debes copiar el "enlace para compartir" en este campo)_
    * INTERACCIÓN
       * Link: El ucabista podrá clickear o tocar la notificacion, por defecto será redirigido a la plataforma al menos que se le indique lo contrario.
    * DESTINO
