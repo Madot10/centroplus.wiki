@@ -6,3 +6,12 @@
 **_No agregues y elimines columnas_**
 
 **_No cambies el orden de las hojas del excel_**
+
+
+***
+## *Biblioteca de archivos/recursos
+Pudiendo editarlo desde el excel los campos _Titulo y Link_ son **obligatorios**, pero _Descripción y Mensaje_ **opcionales**
+
+
+Los _Mensajes_ son personalizados para "Destacado", "Importante" y "Nuevo", cualquier otro mensaje se verá como el último de la imagen.
+![Personalización de banners](https://docs.google.com/uc?id=1a2R8GIZptDjd6okF2CpE9lm3hrfYUked)
