@@ -14,4 +14,6 @@ Pudiendo editarlo desde el excel los campos _Titulo y Link_ son **obligatorios**
 
 
 Los _Mensajes_ son personalizados para "Destacado", "Importante" y "Nuevo", cualquier otro mensaje se verá como el último de la imagen.
+
+
 ![Personalización de banners](https://docs.google.com/uc?id=1a2R8GIZptDjd6okF2CpE9lm3hrfYUked)
