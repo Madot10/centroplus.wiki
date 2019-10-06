@@ -1,7 +1,7 @@
 1. Inicia sesión con el usuario admin asignado.
 2. Desde el menú podrás acceder al panel o desde url xxxxx.github.io/admin/
 3. Selecciona la opción editar contenido.
-4. Se te redirigirá a un excel de Drive dondé podrás editar.
+4. Se te redirigirá a un excel de Drive dónde podrás editar.
 
 **_No agregues y elimines columnas_**
 
@@ -17,3 +17,6 @@ Los _Mensajes_ son personalizados para "Destacado", "Importante" y "Nuevo", cual
 
 
 ![Personalización de banners](https://docs.google.com/uc?id=1a2R8GIZptDjd6okF2CpE9lm3hrfYUked)
+
+***
+## *Calendario de eventos
