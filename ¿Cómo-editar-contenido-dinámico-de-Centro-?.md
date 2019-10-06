@@ -3,6 +3,10 @@
 3. Selecciona la opción editar contenido.
 4. Se te redirigirá a un excel de Drive dónde podrás editar.
 
+**O**
+
+1. Ingresa con el link de drive Centro+
+
 **_No agregues y elimines columnas_**
 
 **_No cambies el orden de las hojas del excel_**
